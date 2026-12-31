@@ -2,10 +2,11 @@
 
 # Sarah Zanardi
 
-### Data Engineer & Data Scientist
+### Logistics & Data Analytics Specialist
 
-Pipelines, analytics and BI for logistics and operations — SQL, Python, PySpark and Power BI, from raw data to decision.
-Author of Query Compass Lab and Logistics Simulation Lab. Currently at Mercado Livre.
+Data engineer and data scientist specialized in logistics and operations. I build pipelines, analytics and BI that turn raw data into decisions — SQL, Python, PySpark, Databricks and Power BI.
+
+Author of **Logistics Simulation Lab**, a distribution-center simulation with 5 scenarios over 90 days comparing fill rate, safety stock and total cost, and **Query Compass Lab**, a SQL practice platform guided by real business questions. Currently at Mercado Livre.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sarah_Zanardi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarahzanardi/)
 [![GitHub](https://img.shields.io/badge/GitHub-SarahZanardi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SarahZanardi)
@@ -52,7 +53,7 @@ Author of Query Compass Lab and Logistics Simulation Lab. Currently at Mercado L
 
 ## Specialties
 
-Data engineering, ETL/ELT, Lakehouse, Databricks, Apache Spark, Microsoft Fabric, analytical SQL, Power BI, DAX, machine learning, churn prediction, demand forecasting, inventory optimization, logistics analytics and supply chain analytics.
+Logistics and supply chain analytics, warehouse simulation, inventory optimization, service level, data engineering, ETL/ELT, Medallion architecture, Lakehouse, analytical SQL, Power BI, DAX, machine learning and demand forecasting.
 
 ---
 
