@@ -1,13 +1,28 @@
-<div align="center">
+![Sarah Zanardi — Data Engineer and Data Scientist](banner.svg)
 
 # Sarah Zanardi
 
-### Data Engineer & Data Scientist
+Data Engineer & Data Scientist building pipelines, analytics and BI for logistics and operations — SQL, Python, PySpark and Power BI, from raw data to decision. Author of Query Compass Lab and Logistics Simulation Lab. Currently at Mercado Livre. Clean data, clear decisions.
 
-**Pipelines, modelagem analítica e BI — do dado bruto à decisão.**
+**My projects**
+- [Logistics Simulation Lab](https://github.com/SarahZanardi/logistics-simulation-lab) — warehouse simulation in Python: 5 scenarios over 90 days comparing fill rate, safety stock and total cost, with a 3D view of the operation.
+- **Query Compass Lab** — hands-on SQL practice in Portuguese, guided by real business questions. *Learn SQL by asking better business questions.*
+- [Microsoft Fabric Architecture](https://github.com/SarahZanardi/microsoft-fabric-architecture) — Medallion architecture on Microsoft Fabric: Lakehouse, semantic modeling and Power BI reports.
+- [Data Engineering with PySpark](https://github.com/SarahZanardi/data-engineering-pyspark) — Apache Spark and PySpark on Databricks: transformations, joins and performance.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sarahzanardi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarahzanardi/)
-[![Portfolio](https://img.shields.io/badge/Portf%C3%B3lio-sarahzanardi.github.io-111827?style=for-the-badge&logo=github&logoColor=white)](https://sarahzanardi.github.io/data-strategy-portfolio/)
+**Also here:** [Churn Prediction](https://github.com/SarahZanardi/Projeto_-Churn-_Prediction) · [Power BI Projects](https://github.com/SarahZanardi/Power-BI-Projects) · [python-nao-programadores](https://github.com/SarahZanardi/python-nao-programadores) · Bússola de Dados *(in preparation — accessible data & BI for small businesses)*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sarah_Zanardi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarahzanardi/)
+[![GitHub](https://img.shields.io/badge/GitHub-SarahZanardi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SarahZanardi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sarahzanardi.github.io-D4AF37?style=for-the-badge&logo=github&logoColor=black)](https://sarahzanardi.github.io/data-strategy-portfolio/)
+
+![Contributions](https://github-readme-streak-stats.herokuapp.com/?user=SarahZanardi&theme=dark&hide_border=true&background=0A1628&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37)
+
+![Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=SarahZanardi&show_icons=true&theme=dark&hide_border=true&bg_color=0A1628&title_color=D4AF37&icon_color=D4AF37&text_color=F5F5F0)
+
+---
+
+## Stack
 
 ![SQL](https://img.shields.io/badge/SQL-0F766E?style=flat-square&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -18,56 +33,12 @@
 ![Oracle OCI](https://img.shields.io/badge/Oracle%20OCI-C74634?style=flat-square&logo=oracle&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-
-
-</div>
-
----
-
-## O que eu construo
-
 | Frente | Na prática |
 |---|---|
-| **Engenharia de dados** | Pipelines de ingestão e transformação com PySpark, arquitetura Medallion (Bronze → Silver → Gold), modelagem dimensional |
-| **Analytics & BI** | SQL analítico, KPIs operacionais e dashboards em Power BI que respondem pergunta de negócio, não só mostram número |
-| **Ciência de dados** | Modelos preditivos (churn, atraso de entrega), simulação de cenários e análise exploratória em Python |
-| **Logística & operações** | Simulação de armazém, nível de serviço, estoque de segurança e custo total — dados aplicados à operação |
-
-## Projetos em destaque
-
-### 🚚 [Logistics Simulation Lab](https://github.com/SarahZanardi/logistics-simulation-lab)
-Simulação de um centro de distribuição em Python: 5 cenários em 90 dias comparando fill rate, estoque, backlog e custo total — com visualização 3D do armazém.
-`Python` · `Simulação` · `Supply Chain` · `Dados sintéticos`
-
-### 🧭 Query Compass Lab
-Plataforma de prática de SQL em português, com missões guiadas por perguntas reais de negócio.
-*Learn SQL by asking better business questions.*
-
-### 🏗️ [Microsoft Fabric Architecture](https://github.com/SarahZanardi/microsoft-fabric-architecture)
-Arquitetura Medallion no Microsoft Fabric: Lakehouse, modelagem semântica e relatórios em Power BI.
-`Microsoft Fabric` · `Lakehouse` · `Power BI`
-
-### ⚡ [Data Engineering with PySpark](https://github.com/SarahZanardi/data-engineering-pyspark)
-Conceitos e prática de Apache Spark e PySpark no Databricks: transformações, joins e performance.
-`PySpark` · `Databricks` · `Spark SQL`
-
-### 📉 [Churn Prediction](https://github.com/SarahZanardi/Projeto_-Churn-_Prediction)
-Predição de churn em telecom com Random Forest sobre o dataset Telco Customer Churn.
-`Python` · `Machine Learning` · `Scikit-learn`
-
-### 📊 [Power BI Projects](https://github.com/SarahZanardi/Power-BI-Projects)
-Dashboards e análises em Power BI: DAX, modelagem e storytelling com dados.
-`Power BI` · `DAX` · `BI`
-
-## Stack
-
-```text
-Linguagens     SQL · Python
-Processamento  PySpark · Apache Spark · Databricks
-Plataformas    Microsoft Fabric · Oracle OCI · Google Cloud (GCP)
-BI & Viz       Power BI · DAX · modelagem semântica
-Métodos        Medallion · modelagem dimensional · Lean Six Sigma
-```
+| **Engenharia de dados** | Pipelines ETL/ELT com PySpark, arquitetura Medallion (Bronze → Silver → Gold), modelagem dimensional |
+| **Analytics & BI** | SQL analítico, KPIs operacionais e dashboards em Power BI que respondem pergunta de negócio |
+| **Ciência de dados** | Modelos preditivos (churn, atraso de entrega), simulação de cenários, análise exploratória em Python |
+| **Logística & operações** | Simulação de armazém, nível de serviço, estoque de segurança e custo total |
 
 ## Formação & certificações
 
@@ -75,12 +46,6 @@ Métodos        Medallion · modelagem dimensional · Lean Six Sigma
 - **Pós-graduação em Big Data e Ciência de Dados** — FACUVALE
 - **Associate's Degree — Understanding and Visualizing Data with Python** — University of Michigan
 - **Oracle OCI 2025** — Certified Foundations Associate · Certified AI Foundations Associate
-
-## Também por aqui
-
-- **[python-nao-programadores](https://github.com/SarahZanardi/python-nao-programadores)** — fundamentos de Python para quem está começando
-- **Bússola de Dados** *(projeto em preparação)* — dados e BI acessíveis para o pequeno empreendedor: faturamento, margem e caixa sem complicação
-
 
 ## Onde já estive
 
@@ -90,16 +55,6 @@ Métodos        Medallion · modelagem dimensional · Lean Six Sigma
 <td align="center"><img src="https://raw.githubusercontent.com/SarahZanardi/SarahZanardi/main/assets/mercadolivre-itupeva.svg" width="260" alt="Sarah Zanardi no Mercado Livre em Itupeva RC05 — dados, logística e supply chain"><br><sub><strong>Mercado Livre, Itupeva (RC05)</strong> — onde trabalho atualmente, com dados aplicados à logística</sub></td>
 </tr>
 </table>
-
----
-
-<div align="center">
-
-**Dados bem organizados mudam decisões.**
-
-[LinkedIn](https://www.linkedin.com/in/sarahzanardi/) · [Portfólio](https://sarahzanardi.github.io/data-strategy-portfolio/)
-
-</div>
 
 ## Especialidades
 
