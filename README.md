@@ -1,5 +1,7 @@
 <div align="center">
 
+![Sarah Zanardi — Logistics and Data Analytics Specialist](banner.svg)
+
 # Sarah Zanardi
 
 ### Logistics & Data Analytics Specialist
@@ -25,9 +27,13 @@ Author of **Logistics Simulation Lab**, a distribution-center simulation with 5 
 
 ---
 
+## Currently
+
+Building data products for logistics and operations, publishing SQL and analytics content, and growing Query Compass Lab.
+
 ## Projects
 
-- **[Logistics Simulation Lab](https://github.com/SarahZanardi/logistics-simulation-lab)** — warehouse simulation in Python: 5 scenarios over 90 days, fill rate, inventory and total cost
+- **[Logistics Simulation Lab](https://github.com/SarahZanardi/logistics-simulation-lab)** — warehouse simulation in Python: 5 scenarios over 90 days — safety stock reached 100% fill rate at the lowest total cost (R$ 150k)
 - **[Query Compass Lab](https://muse.ai/s/pergunte-aos-dados-gs6xqs00xx9xfo/_TxygWT2s0VzyreexB19tg_pMPvptt0Y8KRh1gHzSl8)** — SQL practice platform guided by real business questions
 - **[Microsoft Fabric Architecture](https://github.com/SarahZanardi/microsoft-fabric-architecture)** — Medallion architecture, Lakehouse and Power BI
 - **[Data Engineering with PySpark](https://github.com/SarahZanardi/data-engineering-pyspark)** — Apache Spark and PySpark on Databricks
