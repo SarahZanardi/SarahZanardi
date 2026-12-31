@@ -90,3 +90,15 @@ Métodos        Medallion · modelagem dimensional · Lean Six Sigma
 [LinkedIn](https://www.linkedin.com/in/sarahzanardi/) · [Portfólio](https://sarahzanardi.github.io/data-strategy-portfolio/)
 
 </div>
+
+## Especialidades
+
+**Engenharia de dados:** pipelines ETL/ELT, arquitetura Medallion, Lakehouse, modelagem dimensional, qualidade de dados, Databricks, Apache Spark, PySpark, Microsoft Fabric, SQL Server, Oracle, PostgreSQL.
+
+**Análise de dados e BI:** SQL analítico, Power BI, DAX, dashboards executivos, KPIs operacionais, análise exploratória, Python, Pandas.
+
+**Ciência de dados:** machine learning, predição de churn, previsão de demanda, simulação de cenários, otimização de estoque, logística e supply chain.
+
+**Cloud:** Oracle Cloud Infrastructure (OCI), Google Cloud Platform (GCP), Microsoft Fabric.
+
+*Data Engineer · Data Scientist · Analytics Engineer · BI Developer · SQL · Python · PySpark · Power BI · Databricks · Microsoft Fabric · Oracle OCI · GCP · Logistics Analytics · Supply Chain Analytics*
