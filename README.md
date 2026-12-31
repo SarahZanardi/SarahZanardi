@@ -16,9 +16,9 @@ Data Engineer & Data Scientist building pipelines, analytics and BI for logistic
 [![GitHub](https://img.shields.io/badge/GitHub-SarahZanardi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SarahZanardi)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sarahzanardi.github.io-D4AF37?style=for-the-badge&logo=github&logoColor=black)](https://sarahzanardi.github.io/data-strategy-portfolio/)
 
-![Contributions](https://github-readme-streak-stats.herokuapp.com/?user=SarahZanardi&theme=dark&hide_border=true&background=0A1628&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37)
+![Contributions](https://github-readme-streak-stats.herokuapp.com/?user=SarahZanardi&theme=dark&hide_border=true&background=0A1414&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37)
 
-![Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=SarahZanardi&show_icons=true&theme=dark&hide_border=true&bg_color=0A1628&title_color=D4AF37&icon_color=D4AF37&text_color=F5F5F0)
+![Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=SarahZanardi&show_icons=true&theme=dark&hide_border=true&bg_color=0A1414&title_color=D4AF37&icon_color=D4AF37&text_color=F5F5F0)
 
 ---
 
