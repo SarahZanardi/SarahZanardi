@@ -81,6 +81,16 @@ Métodos        Medallion · modelagem dimensional · Lean Six Sigma
 - **[python-nao-programadores](https://github.com/SarahZanardi/python-nao-programadores)** — fundamentos de Python para quem está começando
 - **Bússola de Dados** *(projeto em preparação)* — dados e BI acessíveis para o pequeno empreendedor: faturamento, margem e caixa sem complicação
 
+
+## Onde já estive
+
+<table>
+<tr>
+<td align="center"><img src="assets/google.svg" width="200" alt="Sarah Zanardi no Google — cientista de dados, engenharia de dados e Google Cloud"><br><sub><strong>Google</strong> — evento e comunidade de tecnologia</sub></td>
+<td align="center"><img src="assets/mercadolivre-itupeva.svg" width="260" alt="Sarah Zanardi no Mercado Livre em Itupeva RC05 — dados, logística e supply chain"><br><sub><strong>Mercado Livre, Itupeva (RC05)</strong> — onde trabalho atualmente, com dados aplicados à logística</sub></td>
+</tr>
+</table>
+
 ---
 
 <div align="center">
