@@ -19,7 +19,6 @@
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 
-![Armazém 3D animado](warehouse-3d.svg)
 
 </div>
 
