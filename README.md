@@ -52,13 +52,6 @@ Author of **Logistics Simulation Lab**, a distribution-center simulation with 5 
 - Oracle OCI 2025 — Certified Foundations Associate · Certified AI Foundations Associate
 
 
-## Where I've been
-
-| Google | Mercado Livre, Itupeva |
-|---|---|
-| ![Sarah Zanardi at Google — data scientist, data engineering and Google Cloud](https://raw.githubusercontent.com/SarahZanardi/SarahZanardi/main/assets/google.svg) | ![Sarah Zanardi at Mercado Livre in Itupeva RC05 — data, logistics and supply chain](https://raw.githubusercontent.com/SarahZanardi/SarahZanardi/main/assets/mercadolivre-itupeva.svg) |
-| Tech events and community | Where I work today, with data applied to logistics |
-
 ## Specialties
 
 Logistics and supply chain analytics, warehouse simulation, inventory optimization, service level, data engineering, ETL/ELT, Medallion architecture, Lakehouse, analytical SQL, Power BI, DAX, machine learning and demand forecasting.
