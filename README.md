@@ -28,7 +28,7 @@ Author of **Logistics Simulation Lab**, a distribution-center simulation with 5 
 ## Projects
 
 - **[Logistics Simulation Lab](https://github.com/SarahZanardi/logistics-simulation-lab)** — warehouse simulation in Python: 5 scenarios over 90 days, fill rate, inventory and total cost
-- **Query Compass Lab** — SQL practice platform in Portuguese, guided by real business questions
+- **[Query Compass Lab](https://muse.ai/s/pergunte-aos-dados-gs6xqs00xx9xfo/_TxygWT2s0VzyreexB19tg_pMPvptt0Y8KRh1gHzSl8)** — SQL practice platform guided by real business questions
 - **[Microsoft Fabric Architecture](https://github.com/SarahZanardi/microsoft-fabric-architecture)** — Medallion architecture, Lakehouse and Power BI
 - **[Data Engineering with PySpark](https://github.com/SarahZanardi/data-engineering-pyspark)** — Apache Spark and PySpark on Databricks
 - **[Churn Prediction](https://github.com/SarahZanardi/Projeto_-Churn-_Prediction)** — telecom churn prediction with Random Forest
@@ -50,6 +50,14 @@ Author of **Logistics Simulation Lab**, a distribution-center simulation with 5 
 - Big Data e Ciência de Dados — FACUVALE
 - Understanding and Visualizing Data with Python — University of Michigan
 - Oracle OCI 2025 — Certified Foundations Associate · Certified AI Foundations Associate
+
+
+## Where I've been
+
+| Google | Mercado Livre, Itupeva |
+|---|---|
+| ![Sarah Zanardi at Google — data scientist, data engineering and Google Cloud](https://raw.githubusercontent.com/SarahZanardi/SarahZanardi/main/assets/google.svg) | ![Sarah Zanardi at Mercado Livre in Itupeva RC05 — data, logistics and supply chain](https://raw.githubusercontent.com/SarahZanardi/SarahZanardi/main/assets/mercadolivre-itupeva.svg) |
+| Tech events and community | Where I work today, with data applied to logistics |
 
 ## Specialties
 
