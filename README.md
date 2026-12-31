@@ -1,8 +1,8 @@
 <div align="center">
 
-![Sarah Zanardi — Logistics and Data Analytics Specialist](banner.svg)
+![Sarah Zanardi Lima — Logistics and Data Analytics Specialist at Mercado Livre](banner-meli.svg)
 
-# Sarah Zanardi
+# Sarah Zanardi Lima
 
 ### Logistics & Data Analytics Specialist
 
