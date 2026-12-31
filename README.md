@@ -7,6 +7,15 @@
 Pipelines, analytics and BI for logistics and operations — SQL, Python, PySpark and Power BI.
 Author of Query Compass Lab and Logistics Simulation Lab. Currently at Mercado Livre.
 
+![SQL](https://img.shields.io/badge/SQL-111827?style=flat-square)
+![Python](https://img.shields.io/badge/Python-111827?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-111827?style=flat-square)
+![Databricks](https://img.shields.io/badge/Databricks-111827?style=flat-square&labelColor=FF3621)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-111827?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-111827?style=flat-square)
+![Oracle OCI](https://img.shields.io/badge/Oracle%20OCI-111827?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-111827?style=flat-square)
+
 [LinkedIn](https://www.linkedin.com/in/sarahzanardi/) · [Portfolio](https://sarahzanardi.github.io/data-strategy-portfolio/)
 
 </div>
