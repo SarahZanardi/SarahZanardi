@@ -86,8 +86,8 @@ Métodos        Medallion · modelagem dimensional · Lean Six Sigma
 
 <table>
 <tr>
-<td align="center"><img src="assets/google.svg" width="200" alt="Sarah Zanardi no Google — cientista de dados, engenharia de dados e Google Cloud"><br><sub><strong>Google</strong> — evento e comunidade de tecnologia</sub></td>
-<td align="center"><img src="assets/mercadolivre-itupeva.svg" width="260" alt="Sarah Zanardi no Mercado Livre em Itupeva RC05 — dados, logística e supply chain"><br><sub><strong>Mercado Livre, Itupeva (RC05)</strong> — onde trabalho atualmente, com dados aplicados à logística</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/SarahZanardi/SarahZanardi/main/assets/google.svg" width="200" alt="Sarah Zanardi no Google — cientista de dados, engenharia de dados e Google Cloud"><br><sub><strong>Google</strong> — evento e comunidade de tecnologia</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/SarahZanardi/SarahZanardi/main/assets/mercadolivre-itupeva.svg" width="260" alt="Sarah Zanardi no Mercado Livre em Itupeva RC05 — dados, logística e supply chain"><br><sub><strong>Mercado Livre, Itupeva (RC05)</strong> — onde trabalho atualmente, com dados aplicados à logística</sub></td>
 </tr>
 </table>
 
