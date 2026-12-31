@@ -59,8 +59,8 @@ Building data products for logistics and operations, publishing SQL and analytic
 
 ## Education & certifications
 
-- Gestão de Negócios e Inovação — FATEC Sumaré
-- Big Data e Ciência de Dados — FACUVALE
+- Business Management and Innovation — FATEC Sumaré
+- Big Data and Data Science — FACUVALE
 - Understanding and Visualizing Data with Python — University of Michigan
 - Oracle OCI 2025 — Certified Foundations Associate · Certified AI Foundations Associate
 
@@ -71,5 +71,5 @@ Logistics and supply chain analytics, warehouse simulation, inventory optimizati
 ---
 
 <div align="center">
-<sub>Dados bem organizados mudam decisões.</sub>
+<sub>Well-organized data changes decisions.</sub>
 </div>
